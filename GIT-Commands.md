@@ -1,10 +1,10 @@
 ### Some of the GIT commands
-. clone
+1. clone
 
-. diff
+1. diff
 
-. pull
+1. pull
 
-. push
+1. push
 
 ![GITHUB Logo](images/github_logo.png)
